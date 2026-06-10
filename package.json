@@ -1,0 +1,28 @@
+{
+  "name": "world-cup-2026-calendar-generator",
+  "author": {
+    "name": "umar sesay",
+    "email": "mail@umarsesay.com"
+  },
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Generate timezone-safe ICS calendars for the FIFA World Cup 2026 schedule.",
+  "scripts": {
+    "build-calendars": "tsx src/cli/main.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/**/*.test.ts"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "commander": "^12.1.0",
+    "ical-generator": "^8.0.1",
+    "luxon": "^3.5.0"
+  },
+  "devDependencies": {
+    "@types/luxon": "^3.7.1",
+    "@types/node": "^22.15.30",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
